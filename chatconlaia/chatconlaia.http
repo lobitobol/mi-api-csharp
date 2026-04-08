@@ -1,0 +1,6 @@
+@chatconlaia_HostAddress = http://localhost:5129
+
+GET {{chatconlaia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
